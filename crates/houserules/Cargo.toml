@@ -38,7 +38,7 @@ url = "=2.5.9"
 walkdir = "=2.5.1"
 
 [target."cfg(unix)".dev-dependencies]
-libc = "=0.2.191"
+libc = "=0.2.192"
 
 [dev-dependencies]
 jsonschema = { version = "=0.61.2", default-features = false }
